@@ -13,7 +13,7 @@ I run [QANATONE](https://www.qanatone.com).
 
 Source-available under PolyForm Noncommercial: free to read, run and study; commercial use needs a licence.
 
-**[agent-holding](https://github.com/enesbsgluu/agent-holding)** is a governed multi-agent RAG system over SEC 10-K filings.
+**[agent-holding](https://github.com/enesbsgluu/agent-holding)** is a governed multi-agent RAG system over SEC 10-K filings. Live demo: [agent-holding-demo.onrender.com](https://agent-holding-demo.onrender.com).
 
 - BM25, LSA and neural embeddings fused and reranked, with a Qdrant vector-database backend. Plus a two-layer prompt-injection defence, an A/B/C approval gate and a hash-chained audit trail.
 - Cited answers. Every number is checked against its source, its claim, its date and its direction (rose / fell). The validator blocks 98.2% of deliberately corrupted answers.
