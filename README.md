@@ -1,0 +1,42 @@
+# Enes Başoğlu
+
+I build AI agent systems that can be governed and measured:
+
+- authority lives in configuration;
+- anything that leaves the company waits for a person;
+- no claim goes out without a source;
+- results tables are written by the evaluation scripts, not typed by hand.
+
+I run [QANATONE](https://www.qanatone.com).
+
+## Projects
+
+Source-available under PolyForm Noncommercial: free to read, run and study; commercial use needs a licence.
+
+**[agent-holding](https://github.com/enesbsgluu/agent-holding)** is a governed multi-agent RAG system over SEC 10-K filings.
+
+- Hybrid retrieval, two-layer prompt-injection defence, an A/B/C approval gate and a hash-chained audit trail.
+- Cited answers, with every number checked against its source. The validator blocks 96.4% of deliberately corrupted answers.
+- Held-out test with a live model (Gemini Flash-Lite, run once after the protocol was committed): the right evidence cited 75.0% of the time, against 64.3% for the offline baseline.
+
+**[kalkan](https://github.com/enesbsgluu/kalkan)** is a static security auditor for AI-agent projects.
+
+- It finds tool poisoning, hidden instructions, exfiltration directives, hard-coded secrets, unpinned MCP servers and over-broad permissions, in JSON, YAML, Python and TypeScript. Output is SARIF for GitHub code scanning.
+- It has been through two blind real-world scans with the detectors frozen before cloning. In the second, the repository list was also published first.
+- The wrong findings are published too: 6 of 42 in the second scan.
+
+**[qanatone-agents](https://github.com/enesbsgluu/qanatone-agents)** holds 37 agent cards defined by authority rather than personality.
+
+- A 12-rule linter checks them. On its first run it found two real problems in the hand-written cards. One was authority: a booking agent could propose meeting times without a person's approval.
+- The cards render to Claude Code subagents and to `AGENTS.md`.
+
+## How the work is checked
+
+- Dev and held-out test splits are fixed before tuning. Changes are tuned on dev only; the test split is reported, never tuned on.
+- In blind evaluations the code is frozen before any new data is opened.
+- CI on every repository runs the tests, a Kalkan scan and CodeQL. Secret scanning and Dependabot are on. agent-holding also fails the build if any metric drops below its regression floor.
+- New commits are signed, and GitHub Actions are pinned to commit SHAs.
+
+A research engine I built (closed source) analyses how management teams decide, sector by sector, across 747 US companies in four sectors, from their own filings.
+
+Contact: info@qanatone.com
