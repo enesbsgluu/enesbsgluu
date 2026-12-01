@@ -28,7 +28,7 @@ Source-available under PolyForm Noncommercial: free to read, run and study; comm
 **[qanatone-agents](https://github.com/enesbsgluu/qanatone-agents)** holds 37 agent cards defined by authority rather than personality.
 
 - A 12-rule linter checks them. On its first run it found two real problems in the hand-written cards. One was authority: a booking agent could propose meeting times without a person's approval.
-- The cards render to Claude Code subagents and to `AGENTS.md`.
+- The cards render to Claude Code subagents, to `AGENTS.md`, and to an authority file that agent-holding's approval gate loads. There, all 72 of their actions are tested by behaviour: a level-C action never runs before a person approves it.
 
 ## How the work is checked
 
